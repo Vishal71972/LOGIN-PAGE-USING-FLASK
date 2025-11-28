@@ -1,0 +1,23 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Verify OTP</title>
+    <link rel="stylesheet" 
+          href="{{ url_for('static', filename='vvv.css') }}">
+</head>
+<body>
+    <h2>Welcome {{ name }} </h2>
+    <h2>Enter Verification Code</h2>
+    
+    <form action="/success" method="POST"> 
+        
+        <input type="hidden" name="username" value="{{ name }}">
+        
+        <label for="otp">Enter OTP: (hint: 999)</label>
+        <input type="text" id="otp" name="otp" required><br><br>
+        
+        <button type="submit">Verify</button>
+    </form>
+</body>
+</html>
